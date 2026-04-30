@@ -8,7 +8,7 @@ VCRM is a working catalog of religious, philosophical, and legal texts, organize
 
 This wiki is an evolving draft — many pages are stubs. Contributions and corrections are welcome.
 
-## The Categories
+## The Formations
 
 - **Śrauta** — Followers of what is heard
 - **Śramaṇa** — Buddhist, Jain, and related heterodox traditions 
