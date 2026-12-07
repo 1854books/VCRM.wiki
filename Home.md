@@ -15,7 +15,7 @@ This wiki is an evolving draft — many pages are stubs. Contributions and corre
 - **Smārta** — Followers of what is remembered 
 - **Bhakti** — Devotion through form 
 - **Sant** — Devotion through immanence
-- **Philosophes** — Early modern and global analogues 
+- **Bhadralok** — Early modern and global analogues 
 
 ## How to use this catalog
 
